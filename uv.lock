@@ -559,15 +559,15 @@ wheels = [
 
 [[package]]
 name = "jupyterbook-patches"
-version = "1.15.0"
+version = "1.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyyaml" },
     { name = "sphinx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2d/31/e33b6009481ce78a4ef764d4c08de0ede335dfc29083badcfb6acb5eedab/jupyterbook_patches-1.15.0.tar.gz", hash = "sha256:f19670582b8d3be2c78d8b72d450c5f54277b33a0d9b1b2863781fc69a7dad9c", size = 20015, upload-time = "2026-06-28T11:56:38.796Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/af/80/06b391615e50408ffcd459f0a5c8d5ffac13762ac0ff63d31ffc0409edd0/jupyterbook_patches-1.16.0.tar.gz", hash = "sha256:6c3aa454c305935cc2ab1603deb46975010c3c69cf7897e720302c6f39f625c6", size = 20457, upload-time = "2026-11-26T12:10:28.869Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f6/54/af203c61a0550c232ed5e859d2c98f3fe80d1248b6ea1c4d4d5621fa08c9/jupyterbook_patches-1.15.0-py3-none-any.whl", hash = "sha256:87da7e97fa0e1f3e8de87c6dba6c1c69f8a7940aa19faa1aa16c78656ad90107", size = 25570, upload-time = "2026-06-28T11:56:37.475Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/f1/1f79c4d3401dcbb2e3c627901bb18f97f05a9c8fd78eb2fd0e3d9e35266e/jupyterbook_patches-1.16.0-py3-none-any.whl", hash = "sha256:fb61b7bb7ab1bbf9b22eef7a496d1c9942301f7ba902a021eb7577bb83d57e7c", size = 26023, upload-time = "2026-11-26T12:10:27.779Z" },
 ]
 
 [[package]]
