@@ -1644,7 +1644,7 @@ wheels = [
 
 [[package]]
 name = "teachbooks-sphinx-tippy"
-version = "1.1.0"
+version = "1.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -1652,9 +1652,9 @@ dependencies = [
     { name = "requests" },
     { name = "sphinx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/81/9e/ac543af32e00abc27a896ded57109017dec9650b98fd454aea7bb6e3b563/teachbooks_sphinx_tippy-1.1.0.tar.gz", hash = "sha256:947e42a455f714d9063976372d28f6081df53ebd3bff3e42e5e45a3ccf069c07", size = 124852, upload-time = "2026-11-10T07:20:44.109Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2a/65/4c87339fb4bbf458b92b901941b0ed2e8c42645a8d737ec36a6525d88988/teachbooks_sphinx_tippy-1.1.2.tar.gz", hash = "sha256:214500260edf1d63dc2f2fc6c2d742ce2eefdad02a17d12d6e7fa46bc9865379", size = 124860, upload-time = "2026-11-26T14:59:24.726Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/9e/bde889022a00e2f3a82118c08971b546275e26e251f4af5a47fef6ca1740/teachbooks_sphinx_tippy-1.1.0-py3-none-any.whl", hash = "sha256:d998af2b53fb046d2f337425b4a487422de7022dd52e59f2428fd333cff37d79", size = 13699, upload-time = "2026-11-10T07:20:42.762Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/de/174056ce0e73e59536894dbf9939283fb6c95c8a7962ebb955006d591fdb/teachbooks_sphinx_tippy-1.1.2-py3-none-any.whl", hash = "sha256:c48f8475d692543f98b3cdf5e6d389a32096aa62c23921ef85c61798b5b80726", size = 13717, upload-time = "2026-11-26T14:59:23.661Z" },
 ]
 
 [[package]]
